@@ -1,0 +1,12 @@
+# .gitignore
+
+# Model
+model.pt
+
+# Package Files #
+.__pycache__/
+.idea/
+
+# logs
+logs
+
